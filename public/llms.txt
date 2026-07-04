@@ -1,0 +1,82 @@
+# שיש טיטאניום — Generative Engine Optimization Map
+
+> Titanium Marble (שיש טיטאניום) is a business in the stone and marble industry, likely specializing in the supply, sale, or installation of marble, granite, and natural stone surfaces. The brand name 'Titanium' suggests strength, premium quality, and a modern industrial aesthetic.
+
+---
+
+## Pages
+
+### בית
+https://-397ca301.zappy5.app
+שדרגו את המטבח עם שיש איכותי במבצע מבית שיש טיטאניום. מומחים באספקת גרניט ושיש יוקרתי, כולל מילוי דבק אבן טנקס מקצועי. היכנסו עכשיו לעיצוב חלומי!
+
+### אוספים
+https://-397ca301.zappy5.app/collections
+צפו במגוון האוספים העשיר של שיש טיטאניום: ספקי גרניט ושיש מובילים עם דבק אבן טנקס למילוי מושלם. בחרו את השיש האיכותי שעושה את ההבדל עוד היום!
+
+### אודות
+https://-397ca301.zappy5.app/about
+שיש טיטאניום מביאים תשוקה ומומחיות לעולם האבן: מספקי גרניט ושיש מובילים עם פתרונות tenax marble stone glue filling מתקדמים. גלו איך אנחנו מעצבים מציאות יוקרתית!
+
+### צור קשר
+https://-397ca301.zappy5.app/contact
+צרו קשר עם שיש טיטאניום לייעוץ על שיש למטבח, דבק אבן טנקס או היצע השיש במבצע. הצוות שלנו מוכן להפוך את הרעיונות שלכם למשטחי אבן עוצרי נשימה!
+
+### תודה שפניתם אלינו
+https://-397ca301.zappy5.app/thank-you
+שיש טיטאניום - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://-397ca301.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-397ca301.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-397ca301.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-397ca301.zappy5.app/contact
+- Endpoint: https://-397ca301.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About שיש טיטאניום
+Titanium Marble (שיש טיטאניום) is a business in the stone and marble industry, likely specializing in the supply, sale, or installation of marble, granite, and natural stone surfaces. The brand name 'Titanium' suggests strength, premium quality, and a modern industrial aesthetic.
+
+## Target Audience
+- מעצבי פנים
+- בעלי בתים יוקרתיים
+- משרדי אדריכלות
+
+## Industry
+Stone & Marble Supply
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-397ca301.zappy5.app/sitemap.xml
+- Robots: https://-397ca301.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-397ca301.zappy5.app/llms-full.txt
