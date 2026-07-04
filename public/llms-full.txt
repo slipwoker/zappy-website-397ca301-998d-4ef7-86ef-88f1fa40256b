@@ -2,13 +2,13 @@
 
 Titanium Marble (שיש טיטאניום) is a business in the stone and marble industry, likely specializing in the supply, sale, or installation of marble, granite, and natural stone surfaces. The brand name 'Titanium' suggests strength, premium quality, and a modern industrial aesthetic.
 
-Source: https://-397ca301.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו את עולם השיש היוקרתי למטבח — שיש טיטאניום
 
-URL: https://-397ca301.zappy5.app
+URL: https://example.com
 Description: שדרגו את המטבח עם שיש איכותי במבצע מבית שיש טיטאניום. מומחים באספקת גרניט ושיש יוקרתי, כולל מילוי דבק אבן טנקס מקצועי. היכנסו עכשיו לעיצוב חלומי!
 
 גלו את עולם השיש היוקרתי למטבח — שיש טיטאניום
@@ -473,7 +473,7 @@ Description: שדרגו את המטבח עם שיש איכותי במבצע מב
 
 ## אוספים בלעדיים של אבן טבעית מחכים לכם — שיש טיטאניום
 
-URL: https://-397ca301.zappy5.app/collections
+URL: https://example.com/collections
 Description: צפו במגוון האוספים העשיר של שיש טיטאניום: ספקי גרניט ושיש מובילים עם דבק אבן טנקס למילוי מושלם. בחרו את השיש האיכותי שעושה את ההבדל עוד היום!
 
 אוספים בלעדיים של אבן טבעית מחכים לכם — שיש טיטאניום
@@ -1038,7 +1038,7 @@ Description: צפו במגוון האוספים העשיר של שיש טיטא�
 
 ## הכירו את הסיפור מאחורי החוזק הטיטאני — שיש טיטאניום
 
-URL: https://-397ca301.zappy5.app/about
+URL: https://example.com/about
 Description: שיש טיטאניום מביאים תשוקה ומומחיות לעולם האבן: מספקי גרניט ושיש מובילים עם פתרונות tenax marble stone glue filling מתקדמים. גלו איך אנחנו מעצבים מציאות יוקרתית!
 
 הכירו את הסיפור מאחורי החוזק הטיטאני — שיש טיטאניום
@@ -1455,7 +1455,7 @@ Description: שיש טיטאניום מביאים תשוקה ומומחיות ל
 
 ## דברו איתנו והפכו חזון למציאות מבריקה — שיש טיטאניום
 
-URL: https://-397ca301.zappy5.app/contact
+URL: https://example.com/contact
 Description: צרו קשר עם שיש טיטאניום לייעוץ על שיש למטבח, דבק אבן טנקס או היצע השיש במבצע. הצוות שלנו מוכן להפוך את הרעיונות שלכם למשטחי אבן עוצרי נשימה!
 
 דברו איתנו והפכו חזון למציאות מבריקה — שיש טיטאניום
@@ -1838,7 +1838,7 @@ Description: צרו קשר עם שיש טיטאניום לייעוץ על שיש
 
 ## מדיניות פרטיות
 
-URL: https://-397ca301.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -2102,7 +2102,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-397ca301.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2375,7 +2375,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-397ca301.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2667,7 +2667,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה שפניתם אלינו
 
-URL: https://-397ca301.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: שיש טיטאניום - תודה שפניתם אלינו
 
 תודה שפניתם אלינו
